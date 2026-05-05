@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NexusOps — Molecules</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    html, body { margin: 0; padding: 0; background: #0b1220; min-height: 100vh; }
+    body {
+      font-family: "Inter Tight", -apple-system, system-ui, sans-serif;
+      color: #e2e8f0;
+      background:
+        radial-gradient(ellipse at 0% 0%, rgba(16,185,129,.08), transparent 50%),
+        radial-gradient(ellipse at 100% 100%, rgba(6,182,212,.06), transparent 50%),
+        #0b1220;
+      background-attachment: fixed;
+    }
+    .page { max-width: 1280px; margin: 0 auto; padding: 56px 32px 96px; }
+    .header { margin-bottom: 56px; display: flex; align-items: flex-start; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+    .header-main { flex: 1; min-width: 320px; }
+    .nav { display: flex; gap: 4px; padding: 4px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; }
+    .nav a { padding: 8px 14px; border-radius: 7px; font-size: 13px; font-weight: 500; color: #94a3b8; text-decoration: none; transition: background 150ms, color 150ms; }
+    .nav a:hover { color: #e2e8f0; }
+    .nav a.active { background: rgba(16,185,129,0.15); color: #34d399; }
+    .eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px; font-weight: 600; letter-spacing: 0.18em;
+      color: #34d399; text-transform: uppercase; margin-bottom: 14px;
+    }
+    .title {
+      font-size: 42px; font-weight: 600; letter-spacing: -0.025em;
+      line-height: 1.05; color: #f1f5f9; margin: 0 0 6px;
+    }
+    .title em { font-weight: 300; font-style: normal; color: #94a3b8; }
+    .lede { font-size: 16px; color: #94a3b8; max-width: 640px; line-height: 1.55; }
+    .section-title {
+      font-size: 13px; font-weight: 600; letter-spacing: 0.14em;
+      text-transform: uppercase; color: #64748b; font-family: "JetBrains Mono", monospace;
+      margin: 64px 0 20px;
+      padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .grid { display: grid; gap: 20px; }
+    .grid.two { grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); }
+    .grid.three { grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); }
+    .artboard {
+      background: #020617;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 14px;
+      overflow: hidden;
+      min-height: 600px;
+      box-shadow: 0 8px 32px -12px rgba(0,0,0,0.5);
+    }
+    .artboard.tall { min-height: 720px; }
+    .artboard.wide { grid-column: 1 / -1; min-height: 540px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+    .logo {
+      width: 32px; height: 32px; border-radius: 9px;
+      background: linear-gradient(135deg, #34d399, #06b6d4);
+      box-shadow: 0 4px 14px -2px rgba(16,185,129,.5);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .brandname { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: #f1f5f9; }
+  </style>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header-main">
+        <div class="brand">
+          <div class="logo">
+            <svg viewBox="0 0 14 14" fill="none" width="16" height="16">
+              <path d="M2 7L7 2L12 7L7 12L2 7Z" fill="#020617"/>
+              <circle cx="7" cy="7" r="1.6" fill="#020617"/>
+            </svg>
+          </div>
+          <span class="brandname">NexusOps</span>
+        </div>
+        <div class="eyebrow">UI · Molecules</div>
+        <h1 class="title">Composed primitives. <em>The next layer up.</em></h1>
+        <p class="lede">Five molecules built on the atom layer — Card, Stepper, MetricCard, StatusIndicator, Skeleton. Each one wraps multiple atoms with state, animation, and opinionated layout.</p>
+      </div>
+      <nav class="nav">
+        <a href="./index.html">Library</a>
+        <a href="./components.html">Atoms</a>
+        <a href="./molecules.html" class="active">Molecules</a>
+      </nav>
+    </header>
+
+    <div class="section-title">Surfaces &amp; Status</div>
+    <div class="grid two">
+      <div class="artboard tall" id="ab-card"></div>
+      <div class="artboard tall" id="ab-status"></div>
+    </div>
+
+    <div class="section-title">Flow &amp; Data</div>
+    <div class="grid two">
+      <div class="artboard" id="ab-stepper"></div>
+      <div class="artboard tall" id="ab-metric"></div>
+    </div>
+
+    <div class="section-title">Loading states</div>
+    <div class="grid two">
+      <div class="artboard tall" id="ab-skeleton"></div>
+      <div class="artboard tall" id="ab-dashboard"></div>
+    </div>
+  </div>
+
+  <script src="components.compiled.js"></script>
+  <script src="molecules.compiled.js"></script>
+  <script src="molecule-artboards.compiled.js"></script>
+  <script>
+    (function() {
+      const r = ReactDOM, e = React.createElement;
+      r.createRoot(document.getElementById('ab-card')).render(e(window.CardArtboard));
+      r.createRoot(document.getElementById('ab-status')).render(e(window.StatusArtboard));
+      r.createRoot(document.getElementById('ab-stepper')).render(e(window.StepperArtboard));
+      r.createRoot(document.getElementById('ab-metric')).render(e(window.MetricCardArtboard));
+      r.createRoot(document.getElementById('ab-skeleton')).render(e(window.SkeletonArtboard));
+      r.createRoot(document.getElementById('ab-dashboard')).render(e(window.DashboardArtboard));
+      const tc = document.createElement('div');
+      document.body.appendChild(tc);
+      r.createRoot(tc).render(e(window.ToastContainer));
+    })();
+  </script>
+</body>
+</html>
