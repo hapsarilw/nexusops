@@ -843,7 +843,6 @@ export default function ComponentsPage() {
             </div>
             <nav style={{ display: 'flex', gap: 4, padding: 4, background: 'rgba(0,0,0,0.03)', border: '1px solid rgba(0,0,0,0.06)', borderRadius: 10 }}>
               <Link href="/library/components" style={NAV_ACTIVE}>Atoms</Link>
-              <Link href="/library/molecules" style={NAV_LINK}>Molecules</Link>
             </nav>
           </header>
 

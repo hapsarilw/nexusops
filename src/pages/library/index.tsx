@@ -53,11 +53,11 @@ export default function LibraryIndex() {
               lineHeight: 1.05, color: '#f1f5f9', margin: '0 0 6px',
             }}>
               NexusOps library.{' '}
-              <span style={{ fontWeight: 300, color: '#94a3b8' }}>Atoms + molecules.</span>
+              <span style={{ fontWeight: 300, color: '#94a3b8' }}>Atomic components.</span>
             </h1>
 
             <p style={{ fontSize: 16, color: '#94a3b8', maxWidth: 640, lineHeight: 1.55, margin: 0 }}>
-              A single library page for NexusOps UI examples. Open the component and molecule demos to explore the atomic building blocks and composed interface patterns.
+              A single library page for NexusOps UI examples. Open the component demo to explore the atomic building blocks.
             </p>
           </div>
 
@@ -68,7 +68,6 @@ export default function LibraryIndex() {
           }}>
             <Link href="/library" style={NAV_ACTIVE}>Library</Link>
             <Link href="/library/components" style={NAV_LINK}>Components</Link>
-            <Link href="/library/molecules" style={NAV_LINK}>Molecules</Link>
           </nav>
         </header>
 
@@ -96,21 +95,6 @@ export default function LibraryIndex() {
             }}>Open components</Link>
           </div>
 
-          <div style={{
-            background: '#020617', border: '1px solid rgba(255,255,255,0.06)',
-            borderRadius: 18, padding: 28, minHeight: 220,
-            boxShadow: '0 16px 48px -24px rgba(0,0,0,0.8)',
-          }}>
-            <h2 style={{ margin: '0 0 12px', fontSize: 20, color: '#f8fafc' }}>Molecule compositions</h2>
-            <p style={{ margin: 0, color: '#94a3b8', lineHeight: 1.7 }}>
-              Explore composed UI patterns built from the atom layer: cards, steppers, status indicators, skeleton screens, and dashboard states.
-            </p>
-            <Link href="/library/molecules" style={{
-              display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-              marginTop: 24, padding: '12px 18px', borderRadius: 999,
-              background: 'rgba(52,211,153,.15)', color: '#34d399', fontWeight: 600, textDecoration: 'none',
-            }}>Open molecules</Link>
-          </div>
         </div>
 
       </div>
