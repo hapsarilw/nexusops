@@ -1,25 +1,25 @@
 import Link from 'next/link';
 
 const PAGE_BG = `
-  radial-gradient(ellipse at 0% 0%, rgba(16,185,129,.08), transparent 50%),
-  radial-gradient(ellipse at 100% 100%, rgba(6,182,212,.06), transparent 50%),
-  #0b1220
+  radial-gradient(ellipse at 0% 0%, rgba(5,150,105,.05), transparent 50%),
+  radial-gradient(ellipse at 100% 100%, rgba(8,145,178,.04), transparent 50%),
+  #f8fafc
 `;
 
 const NAV_LINK: React.CSSProperties = {
   padding: '8px 14px', borderRadius: 7, fontSize: 13, fontWeight: 500,
-  color: '#94a3b8', textDecoration: 'none', display: 'block',
+  color: '#64748b', textDecoration: 'none', display: 'block',
 };
 const NAV_ACTIVE: React.CSSProperties = {
   ...NAV_LINK,
-  background: 'rgba(16,185,129,0.15)', color: '#34d399',
+  background: 'rgba(5,150,105,0.1)', color: '#059669',
 };
 
 export default function LibraryIndex() {
   return (
     <div style={{
       minHeight: '100vh', background: PAGE_BG, backgroundAttachment: 'fixed',
-      fontFamily: '"Inter Tight", -apple-system, system-ui, sans-serif', color: '#e2e8f0',
+      fontFamily: '"Inter Tight", -apple-system, system-ui, sans-serif', color: '#1e293b',
     }}>
       <div style={{ maxWidth: 1280, margin: '0 auto', padding: '56px 32px 96px' }}>
 
@@ -40,30 +40,30 @@ export default function LibraryIndex() {
                   <circle cx="7" cy="7" r="1.6" fill="#020617" />
                 </svg>
               </div>
-              <span style={{ fontSize: 15, fontWeight: 600, letterSpacing: '-0.01em', color: '#f1f5f9' }}>NexusOps</span>
+              <span style={{ fontSize: 15, fontWeight: 600, letterSpacing: '-0.01em', color: '#0f172a' }}>NexusOps</span>
             </div>
 
             <div style={{
               fontFamily: '"JetBrains Mono", monospace', fontSize: 11, fontWeight: 600,
-              letterSpacing: '0.18em', color: '#34d399', textTransform: 'uppercase', marginBottom: 14,
+              letterSpacing: '0.18em', color: '#059669', textTransform: 'uppercase', marginBottom: 14,
             }}>Library</div>
 
             <h1 style={{
               fontSize: 42, fontWeight: 600, letterSpacing: '-0.025em',
-              lineHeight: 1.05, color: '#f1f5f9', margin: '0 0 6px',
+              lineHeight: 1.05, color: '#0f172a', margin: '0 0 6px',
             }}>
               NexusOps library.{' '}
-              <span style={{ fontWeight: 300, color: '#94a3b8' }}>Atomic components.</span>
+              <span style={{ fontWeight: 300, color: '#64748b' }}>Atomic components.</span>
             </h1>
 
-            <p style={{ fontSize: 16, color: '#94a3b8', maxWidth: 640, lineHeight: 1.55, margin: 0 }}>
+            <p style={{ fontSize: 16, color: '#64748b', maxWidth: 640, lineHeight: 1.55, margin: 0 }}>
               A single library page for NexusOps UI examples. Open the component demo to explore the atomic building blocks.
             </p>
           </div>
 
           <nav style={{
             display: 'flex', gap: 4, padding: 4,
-            background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.06)',
+            background: 'rgba(0,0,0,0.03)', border: '1px solid rgba(0,0,0,0.06)',
             borderRadius: 10,
           }}>
             <Link href="/library" style={NAV_ACTIVE}>Library</Link>
@@ -73,25 +73,25 @@ export default function LibraryIndex() {
 
         <div style={{
           fontSize: 13, fontWeight: 600, letterSpacing: '0.14em',
-          textTransform: 'uppercase', color: '#64748b',
+          textTransform: 'uppercase', color: '#94a3b8',
           fontFamily: '"JetBrains Mono", monospace',
-          margin: '0 0 20px', paddingBottom: 12, borderBottom: '1px solid rgba(255,255,255,0.06)',
+          margin: '0 0 20px', paddingBottom: 12, borderBottom: '1px solid rgba(0,0,0,0.06)',
         }}>Browse the library</div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 20 }}>
           <div style={{
-            background: '#020617', border: '1px solid rgba(255,255,255,0.06)',
+            background: '#ffffff', border: '1px solid rgba(0,0,0,0.06)',
             borderRadius: 18, padding: 28, minHeight: 220,
-            boxShadow: '0 16px 48px -24px rgba(0,0,0,0.8)',
+            boxShadow: '0 4px 24px -8px rgba(0,0,0,0.1), 0 1px 3px rgba(0,0,0,0.06)',
           }}>
-            <h2 style={{ margin: '0 0 12px', fontSize: 20, color: '#f8fafc' }}>Atomic components</h2>
-            <p style={{ margin: 0, color: '#94a3b8', lineHeight: 1.7 }}>
+            <h2 style={{ margin: '0 0 12px', fontSize: 20, color: '#0f172a' }}>Atomic components</h2>
+            <p style={{ margin: 0, color: '#64748b', lineHeight: 1.7 }}>
               Inspect NexusOps core primitives like Button, Input, Badge, Select, Toast, and glass-inspired surfaces. This page shows the base component library.
             </p>
             <Link href="/library/components" style={{
               display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
               marginTop: 24, padding: '12px 18px', borderRadius: 999,
-              background: 'rgba(52,211,153,.15)', color: '#34d399', fontWeight: 600, textDecoration: 'none',
+              background: 'rgba(5,150,105,.1)', color: '#059669', fontWeight: 600, textDecoration: 'none',
             }}>Open components</Link>
           </div>
 
